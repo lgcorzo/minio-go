@@ -6,3 +6,6 @@ functional_tests
 .idea
 vendor/
 .branch-validate/
+.code-review-graph/
+graphify-out/
+*.log
