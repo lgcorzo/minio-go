@@ -65,6 +65,7 @@ jobs:
             -e MINIO_ROOT_USER=minioadmin \
             -e MINIO_ROOT_PASSWORD=minioadmin \
             -e MINIO_CI_CD=true \
+            -e MINIO_API_SIGNATURE_V2=on \
             -e MINIO_KMS_SECRET_KEY="${MINIO_KMS_SECRET_KEY}" \
             -e MINIO_LICENSE="${MINIO_LICENSE}" \
             quay.io/minio/aistor/minio:edge-daily \
