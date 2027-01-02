@@ -19,7 +19,7 @@ This repository (`lgcorzo/minio-go`) is actively maintained under `@lgcorzo` as 
 - **Full Supply-Chain Autonomy:** Zero reliance on upstream breaking license changes or unannounced deprecations.
 - **Dark Gravity Factory Core Integration:** Essential Go SDK powering the autonomous AI factory, high-throughput object storage operations, cryptographic security, and automated agent data pipelines.
 - **Compliance & Security:** Rigorous sovereign maintenance ensuring compliance with EU AI Act, SOC 2 Type II, ISO 25059, and zero-CVE SLAs.
-- **Ecosystem Interoperability:** Direct, validated compatibility with all 38 repositories in `@lgcorzo` (MinIO Server, MC, KES, Operator, DirectPV, Console, SIMD libraries, etc.).
+- **Ecosystem Interoperability:** Direct, validated compatibility with the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem (MinIO Server, MC, KES, Operator, DirectPV, Console, SIMD libraries, etc.).
 
 ### Sovereign Ecosystem Architecture
 
@@ -42,48 +42,16 @@ This repository (`lgcorzo/minio-go`) is actively maintained under `@lgcorzo` as 
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Sovereign Ecosystem Repositories (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-| Category | Repository | Description | Sovereign Status |
-| :--- | :--- | :--- | :--- |
-| **Core Storage** | [lgcorzo/minio](https://github.com/lgcorzo/minio) | High Performance Object Storage | Maintained |
-| | [lgcorzo/mc](https://github.com/lgcorzo/mc) | MinIO Client CLI Tool | Maintained |
-| | [lgcorzo/minio-go](https://github.com/lgcorzo/minio-go) | Official Go Client SDK | Active Core |
-| | [lgcorzo/madmin-go](https://github.com/lgcorzo/madmin-go) | MinIO Admin Go Client SDK | Maintained |
-| **Security & KMS** | [lgcorzo/kes](https://github.com/lgcorzo/kes) | MinIO Key Encryption Service | Maintained |
-| | [lgcorzo/kms-go](https://github.com/lgcorzo/kms-go) | KMS Go Client SDK | Maintained |
-| | [lgcorzo/sio](https://github.com/lgcorzo/sio) | Resilient SSE Encryption Library | Maintained |
-| **Orchestration** | [lgcorzo/operator](https://github.com/lgcorzo/operator) | Kubernetes Operator | Maintained |
-| | [lgcorzo/directpv](https://github.com/lgcorzo/directpv) | CSI Driver for Direct-Attached Storage | Maintained |
-| | [lgcorzo/console](https://github.com/lgcorzo/console) | MinIO Management Console | Maintained |
-| **Performance & SIMD**| [lgcorzo/sha256-simd](https://github.com/lgcorzo/sha256-simd) | SIMD-accelerated SHA256 in Go | Maintained |
-| | [lgcorzo/md5-simd](https://github.com/lgcorzo/md5-simd) | SIMD-accelerated MD5 in Go | Maintained |
-| | [lgcorzo/crc64nvme](https://github.com/lgcorzo/crc64nvme) | SIMD-accelerated CRC64NVME in Go | Maintained |
-| | [lgcorzo/blake2b-simd](https://github.com/lgcorzo/blake2b-simd) | SIMD-accelerated BLAKE2b in Go | Maintained |
-| | [lgcorzo/dshaw](https://github.com/lgcorzo/dshaw) | Direct Storage Hardware Acceleration | Maintained |
-| | [lgcorzo/siphash](https://github.com/lgcorzo/siphash) | Fast Cryptographic Hash Library | Maintained |
-| **Data & Compression**| [lgcorzo/highwayhash](https://github.com/lgcorzo/highwayhash) | High-Speed HighwayHash Algorithm | Maintained |
-| | [lgcorzo/zip](https://github.com/lgcorzo/zip) | Streaming ZIP Engine | Maintained |
-| | [lgcorzo/pkg](https://github.com/lgcorzo/pkg) | Shared System Packages | Maintained |
-| | [lgcorzo/filepath](https://github.com/lgcorzo/filepath) | Optimized File Path Operations | Maintained |
-| **Ecosystem SDKs** | [lgcorzo/minio-java](https://github.com/lgcorzo/minio-java) | Official Java Client SDK | Maintained |
-| | [lgcorzo/minio-py](https://github.com/lgcorzo/minio-py) | Official Python Client SDK | Maintained |
-| | [lgcorzo/minio-js](https://github.com/lgcorzo/minio-js) | Official JavaScript/Node Client SDK | Maintained |
-| | [lgcorzo/minio-dotnet](https://github.com/lgcorzo/minio-dotnet) | Official .NET Client SDK | Maintained |
-| | [lgcorzo/minio-cpp](https://github.com/lgcorzo/minio-cpp) | Official C++ Client SDK | Maintained |
-| **Infrastructure** | [lgcorzo/sidekick](https://github.com/lgcorzo/sidekick) | High-Performance S3 Load Balancer | Maintained |
-| | [lgcorzo/warp](https://github.com/lgcorzo/warp) | S3 Performance Benchmarking Tool | Maintained |
-| | [lgcorzo/doctor](https://github.com/lgcorzo/doctor) | Cluster Diagnostic Utility | Maintained |
-| | [lgcorzo/mint](https://github.com/lgcorzo/mint) | Functional Integration Test Suite | Maintained |
-| | [lgcorzo/community](https://github.com/lgcorzo/community) | Sovereign Community Resources | Maintained |
-| | [lgcorzo/certgen](https://github.com/lgcorzo/certgen) | TLS Certificate Generator | Maintained |
-| | [lgcorzo/event-notification](https://github.com/lgcorzo/event-notification) | S3 Event Notification Service | Maintained |
-| | [lgcorzo/s3-select](https://github.com/lgcorzo/s3-select) | S3 Select Engine | Maintained |
-| | [lgcorzo/bucket-replication](https://github.com/lgcorzo/bucket-replication) | Multi-Site Bucket Replication Engine | Maintained |
-| | [lgcorzo/object-lock](https://github.com/lgcorzo/object-lock) | WORM & Object Locking Module | Maintained |
-| | [lgcorzo/lifecycle-manager](https://github.com/lgcorzo/lifecycle-manager) | Data Lifecycle Management Engine | Maintained |
-| | [lgcorzo/sts-service](https://github.com/lgcorzo/sts-service) | Security Token Service Provider | Maintained |
-| | [lgcorzo/iam-engine](https://github.com/lgcorzo/iam-engine) | Identity & Access Management Engine | Maintained |
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
+
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 Download from Github
 --------------------
